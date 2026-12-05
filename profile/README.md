@@ -6,6 +6,7 @@
   <h1>Turismo Inteligente</h1>
   <p><strong>Araranguá e Balneário Arroio do Silva, Santa Catarina</strong></p>
   <p>Plataforma digital de pesquisa, gestão de dados e inteligência turística.</p>
+  <p><strong>Autores:</strong> Lamine Danfa e Jeremias Fernando Laiton</p>
   <p><a href="https://aratur.site"><strong>Acessar a plataforma</strong></a> | <a href="https://github.com/aratur-sc/aratur">Repositório</a> | <a href="https://github.com/orgs/aratur-sc/projects/1">Gestão do projeto</a></p>
 </div>
 
@@ -57,7 +58,7 @@ JavaScript, HTML, CSS, Node.js, MySQL e Progressive Web App (PWA). O GitHub é u
 
 ## <img src="./assets/academico.svg" width="22" align="absmiddle" alt=""> Contexto acadêmico
 
-| | |
+| Identificação | Informação |
 | --- | --- |
 | Instituição | Universidade Federal de Santa Catarina (UFSC) |
 | Campus | Araranguá |
@@ -66,7 +67,24 @@ JavaScript, HTML, CSS, Node.js, MySQL e Progressive Web App (PWA). O GitHub é u
 | Semestre | 2026.2 |
 | Tema | Turismo Inteligente |
 | Grupo | 6 |
+| Estudantes autores | Lamine Danfa e Jeremias Fernando Laiton |
 | Professores | Jim Lau e Olga Yevseyeva |
+
+### Como citar
+
+DANFA, Lamine; LAITON, Jeremias Fernando. **aratur: plataforma de turismo inteligente**. Projeto Integrador I, Engenharia de Computação, UFSC, Campus Araranguá, 2026. Disponível em: [aratur.site](https://aratur.site).
+
+### Referências
+
+- DANFA, Lamine; LAITON, Jeremias Fernando. *Aratur SC: Turismo Inteligente, planejamento do Grupo 6*. Araranguá: UFSC, 2026. Planilha eletrônica.
+- DANFA, Lamine; LAITON, Jeremias Fernando. *Sprint 1: pesquisa e descoberta, Aratur SC, Turismo Inteligente*. Araranguá: UFSC, 2026.
+- DANFA, Lamine; LAITON, Jeremias Fernando. *Turismo Inteligente: apresentação da Sprint 01*. Araranguá: UFSC, 2026.
+- DANFA, Lamine; LAITON, Jeremias Fernando. *Turismo Inteligente: apresentação da Sprint 02*. Araranguá: UFSC, 2026.
+- ARATUR. *Relatório de inteligência turística: pesquisa de demanda turística*. Araranguá e Balneário Arroio do Silva, 27 nov. 2026.
+- UNIVERSIDADE FEDERAL DE SANTA CATARINA. *Estrutura para o planejamento inicial do projeto; Parte de software: documentação detalhada; Parte de hardware*. Materiais didáticos da disciplina Projeto Integrador I, 2026.
+- NAÇÕES UNIDAS NO BRASIL. [Objetivo de Desenvolvimento Sustentável 12: consumo e produção responsáveis](https://brasil.un.org/pt-br/sdgs/12), meta 12.b.
+
+Os materiais acadêmicos internos são identificados bibliograficamente, sem links públicos.
 
 ## <img src="./assets/acesso.svg" width="22" align="absmiddle" alt=""> Acesso e colaboração
 
