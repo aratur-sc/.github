@@ -9,13 +9,13 @@
   <p><a href="https://aratur.site"><strong>Acessar a plataforma</strong></a> | <a href="https://github.com/aratur-sc/aratur">Repositório</a> | <a href="https://github.com/orgs/aratur-sc/projects/1">Gestão do projeto</a></p>
 </div>
 
-## <img src="./assets/sobre.svg" width="22" alt=""> Sobre o aratur
+## <img src="./assets/sobre.svg" width="22" align="absmiddle" alt=""> Sobre o aratur
 
 O aratur é uma plataforma digital desenvolvida no contexto da disciplina Projeto Integrador I, do curso de Engenharia de Computação da Universidade Federal de Santa Catarina (UFSC), Campus Araranguá. O projeto reúne ferramentas de divulgação de atrativos turísticos, coleta de informações e análise de dados sobre o turismo em Araranguá e Balneário Arroio do Silva.
 
 A proposta é aproximar visitantes, comércio, serviços e gestão pública de informações que contribuam para o planejamento turístico regional. A plataforma organiza as respostas das pesquisas em indicadores e relatórios, facilitando a compreensão do perfil dos visitantes e das condições de atendimento turístico.
 
-## <img src="./assets/objetivos.svg" width="22" alt=""> Objetivos
+## <img src="./assets/objetivos.svg" width="22" align="absmiddle" alt=""> Objetivos
 
 - Facilitar a coleta digital de informações sobre o turismo regional.
 - Identificar o perfil, a origem, os hábitos e as avaliações dos visitantes.
@@ -23,7 +23,7 @@ A proposta é aproximar visitantes, comércio, serviços e gestão pública de i
 - Transformar respostas em indicadores, gráficos e relatórios de apoio ao planejamento.
 - Criar condições para a colaboração entre a comunidade, o setor turístico e a gestão pública.
 
-## <img src="./assets/plataforma.svg" width="22" alt=""> Plataforma turística
+## <img src="./assets/plataforma.svg" width="22" align="absmiddle" alt=""> Plataforma turística
 
 | Módulo | Finalidade |
 | --- | --- |
@@ -32,13 +32,13 @@ A proposta é aproximar visitantes, comércio, serviços e gestão pública de i
 | HPainel | Gestão de pesquisas, lugares, usuários, biblioteca de mídias e campanhas de cupons. |
 | Aplicação PWA | Acesso responsivo e instalação em dispositivos e navegadores compatíveis. |
 
-## <img src="./assets/dados.svg" width="22" alt=""> Inteligência turística e relatórios
+## <img src="./assets/dados.svg" width="22" align="absmiddle" alt=""> Inteligência turística e relatórios
 
 A plataforma organiza as respostas por pergunta e disponibiliza gráficos interativos, frequências, percentuais e filtros por pesquisa, município e período. Os relatórios podem ser exportados em PDF, Excel e CSV, além de uma versão para impressão.
 
 Os indicadores servem de apoio à identificação de necessidades, oportunidades e prioridades no turismo local. A representatividade dos resultados depende da cobertura e da qualidade das respostas coletadas.
 
-## <img src="./assets/projeto.svg" width="22" alt=""> Desenvolvimento e gestão do projeto
+## <img src="./assets/projeto.svg" width="22" align="absmiddle" alt=""> Desenvolvimento e gestão do projeto
 
 O desenvolvimento é organizado em etapas, com acompanhamento de atividades e registro da evolução das funcionalidades.
 
@@ -51,11 +51,11 @@ O desenvolvimento é organizado em etapas, com acompanhamento de atividades e re
 
 O código-fonte, o histórico de versões e os registros de desenvolvimento estão organizados no GitHub. O acompanhamento utiliza Issues, quadro de atividades, sprints, cronograma e gráficos de progresso.
 
-## <img src="./assets/tecnologia.svg" width="22" alt=""> Tecnologias
+## <img src="./assets/tecnologia.svg" width="22" align="absmiddle" alt=""> Tecnologias
 
 JavaScript, HTML, CSS, Node.js, MySQL e Progressive Web App (PWA). O GitHub é utilizado para versionamento e colaboração, e a plataforma web é hospedada na Hostinger.
 
-## <img src="./assets/academico.svg" width="22" alt=""> Contexto acadêmico
+## <img src="./assets/academico.svg" width="22" align="absmiddle" alt=""> Contexto acadêmico
 
 | | |
 | --- | --- |
@@ -68,7 +68,7 @@ JavaScript, HTML, CSS, Node.js, MySQL e Progressive Web App (PWA). O GitHub é u
 | Grupo | 6 |
 | Professores | Jim Lau e Olga Yevseyeva |
 
-## <img src="./assets/acesso.svg" width="22" alt=""> Acesso e colaboração
+## <img src="./assets/acesso.svg" width="22" align="absmiddle" alt=""> Acesso e colaboração
 
 A plataforma turística pode ser consultada em [aratur.site](https://aratur.site). O repositório de código e o painel de gestão são privados, com acesso concedido pela equipe responsável. As contribuições técnicas devem ser organizadas por meio de atividades e branches de desenvolvimento, com revisão antes da integração à versão principal.
 
