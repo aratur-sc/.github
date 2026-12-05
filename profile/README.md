@@ -10,13 +10,13 @@
   <p><a href="https://aratur.site"><strong>Acessar a plataforma</strong></a> | <a href="https://github.com/aratur-sc/aratur">Repositório</a> | <a href="https://github.com/orgs/aratur-sc/projects/1">Gestão do projeto</a></p>
 </div>
 
-## <img src="./assets/sobre.svg" width="22" align="absmiddle" alt=""> SOBRE O ARATUR
+## <img src="./assets/sobre.svg" width="22" align="absmiddle" alt=""> Sobre o aratur
 
 O aratur é uma plataforma digital desenvolvida no contexto da disciplina Projeto Integrador I, do curso de Engenharia de Computação da Universidade Federal de Santa Catarina (UFSC), Campus Araranguá. O projeto reúne ferramentas de divulgação de atrativos turísticos, coleta de informações e análise de dados sobre o turismo em Araranguá e Balneário Arroio do Silva.
 
 A proposta é aproximar visitantes, comércio, serviços e gestão pública de informações que contribuam para o planejamento turístico regional. A plataforma organiza as respostas das pesquisas em indicadores e relatórios, facilitando a compreensão do perfil dos visitantes e das condições de atendimento turístico.
 
-## <img src="./assets/objetivos.svg" width="22" align="absmiddle" alt=""> OBJETIVOS
+## <img src="./assets/objetivos.svg" width="22" align="absmiddle" alt=""> Objetivos
 
 - Facilitar a coleta digital de informações sobre o turismo regional.
 - Identificar o perfil, a origem, os hábitos e as avaliações dos visitantes.
